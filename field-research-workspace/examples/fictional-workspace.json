@@ -1,0 +1,94 @@
+{
+  "format": "fieldwork-v1",
+  "records": [
+    {
+      "id": "d3eb9a04-58a3-431e-87f4-be982c5db719",
+      "name": "Demo A · Corner Café",
+      "category": "Café",
+      "locality": "Example district",
+      "visitDate": "2026-12-01",
+      "researcher": "Demo researcher",
+      "fields": {
+        "products": "",
+        "digital": "",
+        "practices": "Paper order book",
+        "notes": "Fictional example",
+        "custom": []
+      },
+      "points": [
+        {
+          "id": "748cdc7f-17dc-4fb7-b389-d9740ed8365c",
+          "kind": "Problem",
+          "source": "Reported",
+          "text": "Afternoon staff cannot tell which advance orders have been collected.",
+          "tags": [
+            "handover"
+          ]
+        }
+      ],
+      "createdAt": "",
+      "updatedAt": "",
+      "version": 0
+    },
+    {
+      "id": "11ae96bf-a3a8-4ddf-b66c-7ea3d3bad07c",
+      "name": "Demo B · Paper Studio",
+      "category": "Print shop",
+      "locality": "Example district",
+      "visitDate": "2026-12-01",
+      "researcher": "Demo researcher",
+      "fields": {
+        "products": "",
+        "digital": "",
+        "practices": "Paper order book",
+        "notes": "Fictional example",
+        "custom": []
+      },
+      "points": [
+        {
+          "id": "b089fa7e-e98e-4f17-a864-b401fc08c416",
+          "kind": "Problem",
+          "source": "Reported",
+          "text": "The next shift has to call the previous shift to check which orders were collected.",
+          "tags": [
+            "handover"
+          ]
+        }
+      ],
+      "createdAt": "",
+      "updatedAt": "",
+      "version": 0
+    }
+  ],
+  "ideas": [],
+  "problems": [
+    {
+      "id": "320e21c0-03d8-4150-9ffc-2069707bc579",
+      "title": "Collection status gets lost at shift change",
+      "description": "Two sample businesses report the same handover gap.",
+      "affected": "Counter staff",
+      "frequency": "Unknown",
+      "workarounds": "Ask the previous shift",
+      "notes": "Fictional example",
+      "tags": [
+        "handover"
+      ],
+      "status": "Investigating",
+      "priority": "Unassigned",
+      "businessIds": [
+        "d3eb9a04-58a3-431e-87f4-be982c5db719",
+        "11ae96bf-a3a8-4ddf-b66c-7ea3d3bad07c"
+      ],
+      "pointIds": [
+        "748cdc7f-17dc-4fb7-b389-d9740ed8365c",
+        "b089fa7e-e98e-4f17-a864-b401fc08c416"
+      ],
+      "ideaIds": [],
+      "createdBy": "",
+      "updatedBy": "",
+      "createdAt": "",
+      "updatedAt": "",
+      "version": 0
+    }
+  ]
+}
